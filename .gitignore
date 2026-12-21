@@ -1,0 +1,19 @@
+
+# Spring Tool Suite / Eclipse
+.metadata/
+**/.metadata/
+.settings/
+**/.settings/
+.classpath
+.project
+
+# Maven generated files
+target/
+**/target/
+
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+.vscode/
